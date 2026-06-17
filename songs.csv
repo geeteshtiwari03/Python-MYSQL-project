@@ -1,0 +1,501 @@
+track_name,artists,track_genre,popularity
+Perfect,Ed Sheeran,romantic,98
+Lahore,Guru Randhawa,punjabi,98
+Blinding Lights,The Weeknd,pop,98
+Bohemian Rhapsody,Queen,rock,98
+Lose Yourself,Eminem,hip-hop,98
+All of Me,John Legend,romantic,97
+Morni Banke,Harrdy Sandhu,punjabi,97
+Shape of You,Ed Sheeran,pop,97
+Hotel California,Eagles,rock,97
+God's Plan,Drake,hip-hop,97
+A Thousand Years,Christina Perri,romantic,96
+Naach Meri Rani,Guru Randhawa,punjabi,96
+Dance Monkey,Tones and I,pop,96
+Stairway to Heaven,Led Zeppelin,rock,96
+HUMBLE.,Kendrick Lamar,hip-hop,96
+Can't Help Falling in Love,Elvis Presley,romantic,95
+Naagin,Aastha Gill,punjabi,95
+Levitating,Dua Lipa,pop,95
+Smells Like Teen Spirit,Nirvana,rock,95
+Old Town Road,Lil Nas X,hip-hop,95
+Make You Feel My Love,Adele,romantic,94
+Keh Gayi Sorry,Akhil,punjabi,94
+As It Was,Harry Styles,pop,94
+Back in Black,AC/DC,rock,94
+Rockstar,Post Malone ft 21 Savage,hip-hop,94
+Thinking Out Loud,Ed Sheeran,romantic,93
+Nikle Currant,Jassi Gill,punjabi,93
+Stay,The Kid LAROI ft Justin Bieber,pop,93
+Sweet Child O' Mine,Guns N' Roses,rock,93
+Sicko Mode,Travis Scott,hip-hop,93
+Just the Way You Are,Bruno Mars,romantic,92
+Suit Suit,Guru Randhawa,punjabi,92
+Peaches,Justin Bieber,pop,92
+Comfortably Numb,Pink Floyd,rock,92
+Sunflower,Post Malone,hip-hop,92
+Marry You,Bruno Mars,romantic,91
+High Rated Gabru,Guru Randhawa,punjabi,91
+Bad Guy,Billie Eilish,pop,91
+Wish You Were Here,Pink Floyd,rock,91
+Lucid Dreams,Juice WRLD,hip-hop,91
+Lucky,Jason Mraz,romantic,90
+Dj Wale Babu,Badshah,punjabi,90
+Watermelon Sugar,Harry Styles,pop,90
+Under the Bridge,Red Hot Chili Peppers,rock,90
+Congratulations,Post Malone,hip-hop,90
+I Will Always Love You,Whitney Houston,romantic,89
+Kar Gayi Chull,Fazilpuria,punjabi,89
+Circles,Post Malone,pop,89
+Californication,Red Hot Chili Peppers,rock,89
+White Iverson,Post Malone,hip-hop,89
+At Last,Etta James,romantic,88
+Yaarian,Honey Singh,punjabi,88
+Sunflower,Post Malone ft Swae Lee,pop,88
+Losing My Religion,R.E.M.,rock,88
+Nonstop,Drake,hip-hop,88
+My Girl,The Temptations,romantic,87
+Angrezi Beat,Honey Singh,punjabi,87
+Señorita,Shawn Mendes ft Camila Cabello,pop,87
+Everybody Hurts,R.E.M.,rock,87
+Nice for What,Drake,hip-hop,87
+Endless Love,Diana Ross,romantic,86
+Brown Rang,Honey Singh,punjabi,86
+Anti-Hero,Taylor Swift,pop,86
+With or Without You,U2,rock,86
+In My Feelings,Drake,hip-hop,86
+The Power of Love,Celine Dion,romantic,85
+Bom Diggy,Zack Knight,punjabi,85
+Shake It Off,Taylor Swift,pop,85
+Beautiful Day,U2,rock,85
+Hotline Bling,Drake,hip-hop,85
+I Don't Want to Miss a Thing,Aerosmith,romantic,84
+Proper Patola,Badshah ft Aastha Gill,punjabi,84
+Blank Space,Taylor Swift,pop,84
+Wonderwall,Oasis,rock,84
+Started From the Bottom,Drake,hip-hop,84
+Truly Madly Deeply,Savage Garden,romantic,83
+Slowly Slowly,Guru Randhawa,punjabi,83
+Girls Like You,Maroon 5,pop,83
+Don't Look Back in Anger,Oasis,rock,83
+Take Care,Drake ft Rihanna,hip-hop,83
+Everything I Do,Bryan Adams,romantic,82
+Downtown,Guru Randhawa,punjabi,82
+Memories,Maroon 5,pop,82
+Champagne Supernova,Oasis,rock,82
+Gold Digger,Kanye West,hip-hop,82
+Because You Loved Me,Celine Dion,romantic,81
+Imtihaaan,Bilal Saeed,punjabi,81
+Animals,Maroon 5,pop,81
+Clocks,Coldplay,rock,81
+Stronger,Kanye West,hip-hop,81
+Have I Told You Lately,Rod Stewart,romantic,80
+Sauda Khara Khara,Sukhshinder Shinda,punjabi,80
+Thunder,Imagine Dragons,pop,80
+The Scientist,Coldplay,rock,80
+Heartless,Kanye West,hip-hop,80
+When a Man Loves a Woman,Percy Sledge,romantic,79
+Dildarian,Amrinder Gill,punjabi,79
+Believer,Imagine Dragons,pop,79
+Yellow,Coldplay,rock,79
+Power,Kanye West,hip-hop,79
+Beautiful in White,Shane Filan,romantic,78
+Patiala Peg,Diljit Dosanjh,punjabi,78
+Radioactive,Imagine Dragons,pop,78
+Fix You,Coldplay,rock,78
+All of the Lights,Kanye West,hip-hop,78
+From This Moment On,Shania Twain,romantic,77
+Ik Kudi,Diljit Dosanjh,punjabi,77
+Enemy,Imagine Dragons,pop,77
+Speed of Sound,Coldplay,rock,77
+Runaway,Kanye West,hip-hop,77
+I Knew I Loved You,Savage Garden,romantic,76
+Do You Know,Diljit Dosanjh,punjabi,76
+Natural,Imagine Dragons,pop,76
+Welcome to the Black Parade,My Chemical Romance,rock,76
+Monster,Kanye West,hip-hop,76
+Amazed,Lonestar,romantic,75
+5 Taara,Diljit Dosanjh,punjabi,75
+Demons,Imagine Dragons,pop,75
+I'm Not Okay,My Chemical Romance,rock,75
+Dark Fantasy,Kanye West,hip-hop,75
+Can You Feel the Love Tonight,Elton John,romantic,74
+Jind Mahi,Diljit Dosanjh,punjabi,74
+Cheap Thrills,Sia,pop,74
+Helena,My Chemical Romance,rock,74
+HUMBLE.,Kendrick Lamar,hip-hop,74
+My Heart Will Go On,Celine Dion,romantic,73
+Muchh,Diljit Dosanjh,punjabi,73
+Chandelier,Sia,pop,73
+Knights of Cydonia,Muse,rock,73
+DNA.,Kendrick Lamar,hip-hop,73
+Unchained Melody,Righteous Brothers,romantic,72
+Lover,Diljit Dosanjh,punjabi,72
+Elastic Heart,Sia,pop,72
+Uprising,Muse,rock,72
+Swimming Pools,Kendrick Lamar,hip-hop,72
+Let Her Go,Passenger,romantic,71
+G.O.A.T,Diljit Dosanjh,punjabi,71
+Unstoppable,Sia,pop,71
+Supermassive Black Hole,Muse,rock,71
+Money Trees,Kendrick Lamar,hip-hop,71
+Someone Like You,Adele,romantic,70
+Born to Shine,Diljit Dosanjh,punjabi,70
+Titanium,David Guetta ft Sia,pop,70
+Starlight,Muse,rock,70
+Backseat Freestyle,Kendrick Lamar,hip-hop,70
+Stay With Me,Sam Smith,romantic,69
+Shadaa,Diljit Dosanjh,punjabi,69
+Stitches,Shawn Mendes,pop,69
+Madness,Muse,rock,69
+m.A.A.d city,Kendrick Lamar,hip-hop,69
+Shallow,Lady Gaga ft Bradley Cooper,romantic,68
+Clash,Diljit Dosanjh,punjabi,68
+Treat You Better,Shawn Mendes,pop,68
+Hysteria,Muse,rock,68
+Poetic Justice,Kendrick Lamar,hip-hop,68
+Better Together,Jack Johnson,romantic,67
+Vibe,Diljit Dosanjh,punjabi,67
+In My Blood,Shawn Mendes,pop,67
+Enter Sandman,Metallica,rock,67
+Alright,Kendrick Lamar,hip-hop,67
+The Way You Look Tonight,Frank Sinatra,romantic,66
+Ronda Ali Wala,Diljit Dosanjh,punjabi,66
+Mercy,Shawn Mendes,pop,66
+Master of Puppets,Metallica,rock,66
+King Kunta,Kendrick Lamar,hip-hop,66
+Come Away with Me,Norah Jones,romantic,65
+Sartaaj,Satinder Sartaaj,punjabi,65
+Wonder,Shawn Mendes,pop,65
+Nothing Else Matters,Metallica,rock,65
+The Blacker the Berry,Kendrick Lamar,hip-hop,65
+Halo,Beyoncé,romantic,64
+Sai,Satinder Sartaaj,punjabi,64
+Dynamite,BTS,pop,64
+One,Metallica,rock,64
+How Much a Dollar Cost,Kendrick Lamar,hip-hop,64
+Lover,Taylor Swift,romantic,63
+Ikk Pal,Satinder Sartaaj,punjabi,63
+Butter,BTS,pop,63
+Fade to Black,Metallica,rock,63
+99 Problems,Jay-Z,hip-hop,63
+Love Story,Taylor Swift,romantic,62
+Ranjha,Satinder Sartaaj,punjabi,62
+Boy With Luv,BTS,pop,62
+Creep,Radiohead,rock,62
+Empire State of Mind,Jay-Z ft Alicia Keys,hip-hop,62
+You Are the Best Thing,Ray LaMontagne,romantic,61
+Teri Galli,Mannat Noor,punjabi,61
+Fake Love,BTS,pop,61
+Karma Police,Radiohead,rock,61
+Ni**as in Paris,Jay-Z ft Kanye West,hip-hop,61
+God Only Knows,The Beach Boys,romantic,60
+Khaab,Akhil,punjabi,60
+Blood Sweat Tears,BTS,pop,60
+Fake Plastic Trees,Radiohead,rock,60
+Work It,Missy Elliott,hip-hop,60
+Let's Stay Together,Al Green,romantic,59
+Nakhre,Akhil,punjabi,59
+DNA,BTS,pop,59
+High and Dry,Radiohead,rock,59
+Get Ur Freak On,Missy Elliott,hip-hop,59
+Simply the Best,Tina Turner,romantic,58
+Gallan Goodiyaan,Daler Mehndi,punjabi,58
+Happier,Marshmello ft Bastille,pop,58
+Seven Nation Army,The White Stripes,rock,58
+Lose Control,Missy Elliott,hip-hop,58
+Always,Bon Jovi,romantic,57
+Bolo Ta Ra Ra,Daler Mehndi,punjabi,57
+Alone,Marshmello,pop,57
+Fell in Love with a Girl,The White Stripes,rock,57
+Pass That Dutch,Missy Elliott,hip-hop,57
+I Will,The Beatles,romantic,56
+Tunak Tunak Tun,Daler Mehndi,punjabi,56
+Lean On,Major Lazer,pop,56
+Come as You Are,Nirvana,rock,56
+Sicko Mode,Travis Scott,hip-hop,56
+Something,The Beatles,romantic,55
+Woofer,Dr Zeus ft Zora Randhawa,punjabi,55
+One Dance,Drake,pop,55
+In Bloom,Nirvana,rock,55
+Antidote,Travis Scott,hip-hop,55
+In My Life,The Beatles,romantic,54
+Kangna,Falak Shabir,punjabi,54
+God's Plan,Drake,pop,54
+Heart-Shaped Box,Nirvana,rock,54
+Goosebumps,Travis Scott,hip-hop,54
+More Than Words,Extreme,romantic,53
+Pyar Di Pungi,Dr Zeus,punjabi,53
+Hotline Bling,Drake,pop,53
+Lithium,Nirvana,rock,53
+Butterfly Effect,Travis Scott,hip-hop,53
+Forever and Always,Taylor Swift,romantic,52
+Jugni Ji,Rabbi Shergill,punjabi,52
+Complicated,Avril Lavigne,pop,52
+All Apologies,Nirvana,rock,52
+HIGHEST IN THE ROOM,Travis Scott,hip-hop,52
+You're Beautiful,James Blunt,romantic,51
+Bulla Ki Jaana,Rabbi Shergill,punjabi,51
+Girlfriend,Avril Lavigne,pop,51
+The Chain,Fleetwood Mac,rock,51
+Stargazing,Travis Scott,hip-hop,51
+Iris,Goo Goo Dolls,romantic,50
+Ni Main Kina Hasna,Kaur B,punjabi,50
+Sk8er Boi,Avril Lavigne,pop,50
+Go Your Own Way,Fleetwood Mac,rock,50
+Biebs in the Trap,Travis Scott,hip-hop,50
+Yellow,Coldplay,romantic,49
+Afsos Karoge,Bilal Saeed,punjabi,49
+Since You've Been Gone,Kelly Clarkson,pop,49
+Dreams,Fleetwood Mac,rock,49
+Pick Up the Phone,Travis Scott,hip-hop,49
+The Scientist,Coldplay,romantic,48
+295,Sidhu Moosewala,punjabi,48
+Stronger,Kelly Clarkson,pop,48
+Gold Dust Woman,Fleetwood Mac,rock,48
+Outside,Travis Scott,hip-hop,48
+Fix You,Coldplay,romantic,47
+The Last Ride,Sidhu Moosewala,punjabi,47
+Beautiful,Christina Aguilera,pop,47
+Landslide,Fleetwood Mac,rock,47
+Maria I'm Drunk,Travis Scott,hip-hop,47
+Chasing Cars,Snow Patrol,romantic,46
+So High,Sidhu Moosewala,punjabi,46
+Fighter,Christina Aguilera,pop,46
+Mr. Brightside,The Killers,rock,46
+3500,Travis Scott,hip-hop,46
+Tenerife Sea,Ed Sheeran,romantic,45
+Jatt Da Muqabala,Sidhu Moosewala,punjabi,45
+Genie in a Bottle,Christina Aguilera,pop,45
+Somebody Told Me,The Killers,rock,45
+90210,Travis Scott,hip-hop,45
+Kiss Me,Ed Sheeran,romantic,44
+Legend,Sidhu Moosewala,punjabi,44
+Umbrella,Rihanna,pop,44
+Human,The Killers,rock,44
+The Ends,Travis Scott,hip-hop,44
+Photograph,Ed Sheeran,romantic,43
+Same Beef,Sidhu Moosewala,punjabi,43
+Diamonds,Rihanna,pop,43
+All These Things That I've Done,The Killers,rock,43
+Sweet Sweet,Travis Scott,hip-hop,43
+Latch,Sam Smith,romantic,42
+Panjabi Da Puttar,Garry Sandhu,punjabi,42
+Disturbia,Rihanna,pop,42
+Smile Like You Mean It,The Killers,rock,42
+Way Back,Travis Scott,hip-hop,42
+Lay Me Down,Sam Smith,romantic,41
+Naah,Harrdy Sandhu,punjabi,41
+Please Don't Stop the Music,Rihanna,pop,41
+Midnight Show,The Killers,rock,41
+1 train,A$AP Rocky,hip-hop,41
+I'm Not the Only One,Sam Smith,romantic,40
+Hornn Blow,Harrdy Sandhu,punjabi,40
+Single Ladies,Beyoncé,pop,40
+Jenny Was a Friend of Mine,The Killers,rock,40
+Goldie,A$AP Rocky,hip-hop,40
+We Found Love,Rihanna,romantic,39
+Sohne Lagde,Harrdy Sandhu,punjabi,39
+Crazy in Love,Beyoncé,pop,39
+Glamorous Indie Rock & Roll,The Killers,rock,39
+F**kin' Problems,A$AP Rocky,hip-hop,39
+Take Care,Drake ft Rihanna,romantic,38
+Backbone,Harrdy Sandhu,punjabi,38
+Telephone,Lady Gaga ft Beyoncé,pop,38
+Everything Will Be Alright,The Killers,rock,38
+Wild for the Night,A$AP Rocky,hip-hop,38
+Speechless,Dan + Shay,romantic,37
+Bijlee Bijlee,Harrdy Sandhu,punjabi,37
+Poker Face,Lady Gaga,pop,37
+Run for Cover,The Killers,rock,37
+Fashion Killa,A$AP Rocky,hip-hop,37
+From the Ground Up,Dan + Shay,romantic,36
+Kya Baat Ay,Harrdy Sandhu,punjabi,36
+Born This Way,Lady Gaga,pop,36
+Read My Mind,The Killers,rock,36
+Peso,A$AP Rocky,hip-hop,36
+Tequila,Dan + Shay,romantic,35
+Ishq Tera,Guru Randhawa,punjabi,35
+Bad Romance,Lady Gaga,pop,35
+When You Were Young,The Killers,rock,35
+Purple Swag,A$AP Rocky,hip-hop,35
+Meant to Be,Bebe Rexha ft Florida Georgia Line,romantic,34
+Khyaal Rakhya Kar,Guru Randhawa,punjabi,34
+Just Dance,Lady Gaga,pop,34
+Exitlude,The Killers,rock,34
+Bass,A$AP Rocky,hip-hop,34
+Beautiful Crazy,Luke Combs,romantic,33
+Yaar Mod Do,Guru Randhawa,punjabi,33
+Rolling in the Deep,Adele,pop,33
+Believe Me Natalie,The Killers,rock,33
+Jukebox Joints,A$AP Rocky,hip-hop,33
+Die a Happy Man,Thomas Rhett,romantic,32
+Sakhiyaan,Maninder Buttar,punjabi,32
+Hello,Adele,pop,32
+Midnight,The Killers,rock,32
+LVL,A$AP Rocky,hip-hop,32
+Bless the Broken Road,Rascal Flatts,romantic,31
+Mann Bharrya,B Praak ft Jaani,punjabi,31
+Skyfall,Adele,pop,31
+Deadlines and Commitments,The Killers,rock,31
+L$D,A$AP Rocky,hip-hop,31
+God Gave Me You,Blake Shelton,romantic,30
+Qismat,Ammy Virk,punjabi,30
+Set Fire to the Rain,Adele,pop,30
+Who Let You Go,The Killers,rock,30
+Demons,A$AP Rocky,hip-hop,30
+Then,Brad Paisley,romantic,29
+Channo,Gippy Grewal,punjabi,29
+Someone Like You,Adele,pop,29
+Andy You're a Star,The Killers,rock,29
+Multiply,A$AP Rocky,hip-hop,29
+She's Everything,Brad Paisley,romantic,28
+Faraar,Gippy Grewal,punjabi,28
+Save Your Tears,The Weeknd,pop,28
+For Reasons Unknown,The Killers,rock,28
+M'$,A$AP Rocky ft ScHoolboy Q,hip-hop,28
+I Cross My Heart,George Strait,romantic,27
+Supna Vi Na Aave,Gippy Grewal,punjabi,27
+Starboy,The Weeknd,pop,27
+Bones,The Killers,rock,27
+Angels,A$AP Rocky,hip-hop,27
+When You Say Nothing at All,Alison Krauss,romantic,26
+Lahoriye,Amrinder Gill,punjabi,26
+Call Out My Name,The Weeknd,pop,26
+Sam's Town,The Killers,rock,26
+Excuse Me,A$AP Rocky,hip-hop,26
+Keeper of the Stars,Tracy Byrd,romantic,25
+Sadi Gali,Nooran Sisters,punjabi,25
+Earned It,The Weeknd,pop,25
+Enterlude,The Killers,rock,25
+Distorted Records,A$AP Rocky,hip-hop,25
+All I Want Is You,U2,romantic,24
+Ki Banu Duniya Da,Gurdas Maan,punjabi,24
+Can't Feel My Face,The Weeknd,pop,24
+My List,The Killers,rock,24
+Jukebox Joints,A$AP Rocky,hip-hop,24
+Lut Gaye,Jubin Nautiyal,romantic,23
+Challa,Gurdas Maan,punjabi,23
+The Hills,The Weeknd,pop,23
+The River is Wild,The Killers,rock,23
+Purity,A$AP Rocky,hip-hop,23
+Raataan Lambiyan,Jubin Nautiyal,romantic,22
+Saun Di Jhadi,Gurdas Maan,punjabi,22
+I Fall Apart,Post Malone,pop,22
+Uncle Jonny,The Killers,rock,22
+What I Do,A$AP Rocky,hip-hop,22
+Tum Hi Ho,Arijit Singh,romantic,21
+Apna Punjab Hove,Gurdas Maan,punjabi,21
+Congratulations,Post Malone,pop,21
+Bling (Confession of a King),The Killers,rock,21
+Telephone Calls,A$AP Rocky,hip-hop,21
+Tera Ban Jaunga,Akhil Sachdeva,romantic,20
+Dil Taan Pagal Hai,Gurdas Maan,punjabi,20
+Better Now,Post Malone,pop,20
+This River is Wild,The Killers,rock,20
+A$AP Forever,A$AP Rocky,hip-hop,20
+Dil Diyan Gallan,Atif Aslam,romantic,19
+Tere Te,Imran Khan,punjabi,19
+White Iverson,Post Malone,pop,19
+Where the White Boys Dance,The Killers,rock,19
+Praise the Lord,A$AP Rocky,hip-hop,19
+Duniyaa,Akhil,romantic,18
+Kala Tikka,Jass Manak,punjabi,18
+Lucid Dreams,Juice WRLD,pop,18
+Why Do I Keep Counting,The Killers,rock,18
+Kids Turned Out Fine,A$AP Rocky,hip-hop,18
+Jinke Liye,Neha Kakkar,romantic,17
+Patt Lainge,Jass Manak,punjabi,17
+All Girls Are the Same,Juice WRLD,pop,17
+Spaceman,The Killers,rock,17
+Gunz N Butter,A$AP Rocky,hip-hop,17
+Kuch Toh Hua Hai,Sonu Nigam,romantic,16
+Lehanga,Jass Manak,punjabi,16
+Legends,Juice WRLD,pop,16
+A Dustland Fairytale,The Killers,rock,16
+Babushka Boi,A$AP Rocky,hip-hop,16
+Janam Janam,Arijit Singh,romantic,15
+Sharara,Jass Manak,punjabi,15
+Robbery,Juice WRLD,pop,15
+This is Your Life,The Killers,rock,15
+Riot (Rowdy Pipe'n),A$AP Rocky,hip-hop,15
+Ae Dil Hai Mushkil,Arijit Singh,romantic,14
+Ik Tera,Maninder Buttar,punjabi,14
+Wishing Well,Juice WRLD,pop,14
+The World We Live In,The Killers,rock,14
+Sandman,A$AP Rocky,hip-hop,14
+Bulleya,Amit Mishra,romantic,13
+Aaja Ni Aaja,Guru Randhawa,punjabi,13
+Righteous,Juice WRLD,pop,13
+Neon Tiger,The Killers,rock,13
+Brotha Man,A$AP Rocky,hip-hop,13
+Roke Na Ruke Naina,Arijit Singh,romantic,12
+Baby Marvake Maanegi,Guru Randhawa,punjabi,12
+Mood,24kGoldn ft iann dior,pop,12
+Goodnight Travel Well,The Killers,rock,12
+Fukk Sleep,A$AP Rocky,hip-hop,12
+Gerua,Arijit Singh,romantic,11
+Slowly Slowly 2,Guru Randhawa,punjabi,11
+Montero,Lil Nas X,pop,11
+Here with Me,The Killers,rock,11
+OG Beeper,A$AP Rocky,hip-hop,11
+Channa Mereya,Arijit Singh,romantic,10
+Dildara,Jassi Sohal,punjabi,10
+Industry Baby,Lil Nas X,pop,10
+Runaways,The Killers,rock,10
+Calldrops,A$AP Rocky,hip-hop,10
+Phir Bhi Tumko Chahunga,Arijit Singh,romantic,9
+Sohnea,Miss Pooja ft Millind Gaba,punjabi,9
+Panini,Lil Nas X,pop,9
+Miss Atomic Bomb,The Killers,rock,9
+Wavybone,A$AP Rocky,hip-hop,9
+Hawayein,Arijit Singh,romantic,8
+Coke Studio Punjab,Various Artists,punjabi,8
+Roses,SAINt JHN,pop,8
+Heart of a Girl,The Killers,rock,8
+Balling,A$AP Rocky,hip-hop,8
+Mere Rashke Qamar,Nusrat Fateh Ali Khan,romantic,7
+Sunn Ve Baloriaa,Satinder Sartaaj,punjabi,7
+Love Yourself,Justin Bieber,pop,7
+From Here on Out,The Killers,rock,7
+Sundress,A$AP Rocky,hip-hop,7
+Teri Mitti,B Praak,romantic,6
+Ik Kudi,Amit Trivedi,punjabi,6
+Sorry,Justin Bieber,pop,6
+Be Still,The Killers,rock,6
+D.M.B.,A$AP Rocky,hip-hop,6
+Filhall,B Praak ft Akshay Kumar,romantic,5
+Laal Ghaghra,Guru Randhawa,punjabi,5
+What Do You Mean,Justin Bieber,pop,5
+A Matter of Time,The Killers,rock,5
+Shittin' Me,A$AP Rocky,hip-hop,5
+Dil Tod Ke,B Praak,romantic,4
+Made in India,Guru Randhawa,punjabi,4
+Baby,Justin Bieber,pop,4
+The Rising Tide,The Killers,rock,4
+Pharsyde,A$AP Rocky,hip-hop,4
+Ik Vaari Aa,Arijit Singh,romantic,3
+Slowly Slowly (Remix),Guru Randhawa,punjabi,3
+Intentions,Justin Bieber,pop,3
+Flesh and Bone,The Killers,rock,3
+Af Flockaveli,Waka Flocka Flame,hip-hop,3
+Mann Bharrya,B Praak,romantic,2
+Tenu Lehenga,Jass Manak,punjabi,2
+Never Say Never,Justin Bieber,pop,2
+Battle Born,The Killers,rock,2
+Hard in da Paint,Waka Flocka Flame,hip-hop,2
+Ae Dil Hai Mushkil,Arijit Singh,romantic,76
+Rokda,Hardy Sandhu,punjabi,1
+Mistletoe,Justin Bieber,pop,1
+The Way It Was,The Killers,rock,1
+Grove St. Party,Waka Flocka Flame,hip-hop,1
+Bulleya,Amit Mishra,romantic,75
+Lahore (Remix),Guru Randhawa,punjabi,65
+Holy,Justin Bieber ft Chance the Rapper,pop,78
+Carry Me Home,The Killers,rock,1
+No Hands,Waka Flocka Flame,hip-hop,1
+Roke Na Ruke Naina,Arijit Singh,romantic,74
+Slowly Slowly 3,Guru Randhawa,punjabi,64
+Lonely,Justin Bieber ft benny blanco,pop,77
+Shot at the Night,The Killers,rock,1
+Karma,Waka Flocka Flame,hip-hop,1
