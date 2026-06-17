@@ -23,15 +23,14 @@ CREATE TABLE Ratings (
     FOREIGN KEY (SongId) REFERENCES Songs(SongId)
 );
 
-INSERT INTO Songs (SongId, SongName, Artist, Genre)
-VALUES
-(1,'Shape of You', 'Ed Sheeran', 'Pop'),
-(2,'Blinding Lights', 'The Weeknd', 'Pop'),
-(3,'Believer', 'Imagine Dragons', 'Rock'),
-(4,'Radioactive', 'Imagine Dragons', 'Rock'),
-(5,'Perfect', 'Ed Sheeran', 'Romantic'),
-(6,'Tum Hi Ho', 'Arijit Singh', 'Romantic');
+CREATE TABLE Favorites (
+    FavoriteId INT IDENTITY(1,1) PRIMARY KEY,
+    UserId INT NOT NULL,
+    SongId INT NOT NULL,
 
+    FOREIGN KEY (UserId) REFERENCES Users(UserId),
+    FOREIGN KEY (SongId) REFERENCES Songs(SongId)
+);
 SELECT * FROM Ratings;
 
 select * from Users;
